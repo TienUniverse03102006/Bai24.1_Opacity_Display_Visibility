@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>24: Các thuộc tính cơ bản</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Opacity, Display, Visibility</h1>
+    <h2>
+      <ol>
+        <li>
+          Thuộc tính opacity:
+          <ol type="I">
+            <li>Quy định độ trong suốt</li>
+            <li>Chạy từ 0%->100%, or 0.0->1.0</li>
+            <li>
+              Ví dụ: <br />
+              <!-- 
+              h2{
+        opacity: 0;
+      }
+              -->
+              <ol>
+                <li>3.1 Không nhìn thấy giao diện trên màn hình</li>
+                <li>3.2 Vẫn chiếm không gian</li>
+                <li>3.3 Vân tương tác được (Nghĩa là vẫn copy được)</li>
+              </ol>
+            </li>
+          </ol>
+        </li>
+        <li>
+          Thuộc tính display: none <br />
+          <h3>-Ẩn phần tử khỏi giao diện (Xóa cả không gian nó đang chiêm)</h3>
+        </li>
+        <li>
+          Thuộc tính visibility: ẩn hoặc hiện element Ví dụ:
+          <!-- h2{
+    visibility: hidden; /*ẩn*/
+    visibility: visible; /*hiện*/
+} -->
+          <p>Khi visibility là hidden:</p>
+          <ol type="a">
+            <li>Không nhìn thấy trên giao diện</li>
+            <li>Vẫn chiếm không gian</li>
+            <li>Không tương tác được</li>
+          </ol>
+        </li>
+      </ol>
+    </h2>
+    <h4>Miss Universe 2025: Mexico</h4>
+    <h5>Miss Universe 2024: <span>Denmark</span></h5>
+    <h6>Miss Universe 2023: Nicaraguar</h6>
+    <h6>Miss Universe 2022: USA</h6>
+    <h6>Miss Universe 2021: India</h6>
+    <br>
+    <h1>So sánh 3 thuộc tính</h1>
+    <table>
+     <thead>
+        <th>
+          <td >Type</td>
+          <td>Opacity: 0</td>
+          <td>Display: none</td>
+          <td>Visibility</td>
+        </th>
+     </thead>
+      <tbody>
+        <tr>
+          <td colspan="2">Ẩn khỏi giao diện</td>
+          <td>Y</td>
+          <td>Y</td>
+          <td>Y</td>
+        </tr>
+        <tr>
+          <td colspan="2">Chiếm không gian</td>
+          <td>Y</td>
+          <td>N</td>
+          <td>Y</td>
+        </tr>
+        <tr>
+          <td colspan="2">Có thể tương tác</td>
+          <td>Y</td>
+          <td>N</td>
+          <td>N</td>
+        </tr>
+        <tr>
+          <td colspan="2">Ẩn phần tử con</td>
+          <td>Y</td>
+          <td>Y</td>
+          <td>Y</td>
+        </tr>
+        <tr>
+          <td colspan="2">Tính kế thừa</td>
+          <td>N</td>
+          <td>N</td>
+          <td>Y</td>
+        </tr>
+        <tr>
+          <td colspan="2">Hiển thị phần tử con</td>
+          <td>N</td>
+          <td>N</td>
+          <td>Y</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">Hỗ trợ Animations</td>
+          <td>Y</td>
+          <td>N</td>
+          <td>Y</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+h4 {
+  opacity: 100;
+}
+h5 {
+  /* opacity: 0; */
+  /* display: none; */
+  visibility: hidden;
+  background-color: blueviolet;
+  /* Khi độ mờ bằng bao nhiêu thì các yếu tố khác cũng bị làm mờ như thế */
+}
+h6 {
+  opacity: 0.5;
+  /* Tạo nền */
+  background-color: red;
+}
+body {
+  /* Lấy ảnh để làm background */
+  background-image: url(./image/anhThe.jpg);
+}
+span {
+  /* Vì visibility có tính kế thừa và hiện thị phần tử con vậy nên khi cho phần tử con một thuộc tính thì nó cũng có thể nhận được */
+  visibility: visible;
+}
